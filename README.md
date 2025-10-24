@@ -44,8 +44,8 @@ Each client connects to the server using a socket. Once connected, clients can s
 
 ### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/your-username/chat-room-application.git
-cd chat-room-application
+https://github.com/rajvardhan1110/CodeChat
+cd CodeChat
 ```
 
 ### Step 2: Compile the Code
